@@ -61,7 +61,7 @@ Replace these placeholder images with real screenshots before publishing broadly
 ## Install
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/stone28615/ai-daily-review.git
 cd ai-daily-review
 pip install -r requirements.txt
 ```

@@ -7,12 +7,38 @@
 - 不包含真实个人活动样本、历史日报周报、API 密钥和本机绝对路径。
 - 默认不落盘完整原始窗口标题，隐私策略更保守。
 
+英文说明见 [README.md](README.md)。
+
+## 导航
+
+- [功能](#功能)
+- [截图](#截图)
+- [工作流](#工作流)
+- [环境要求](#环境要求)
+- [安装](#安装)
+- [配置](#配置)
+- [用法](#用法)
+- [隐私说明](#隐私说明)
+- [Windows 自动任务](#windows-自动任务)
+
 ## 功能
 
 - 日报：按时间顺序归纳窗口活动，突出事实、时长、上下文和可见产物。
 - 周报：基于已有日报做周维度压缩、行为观察和最终周复盘。
 - 脱敏：支持敏感应用和敏感关键词过滤。
 - 自动化：内置 Windows 计划任务辅助脚本。
+
+## 截图
+
+正式发布前请把下列占位图替换为真实脱敏截图。
+
+### 日报示例
+
+![日报截图占位](docs/screenshots/daily-log-placeholder.png)
+
+### 周报示例
+
+![周报截图占位](docs/screenshots/weekly-review-placeholder.png)
 
 ## 工作流
 
@@ -30,7 +56,7 @@
 ## 安装
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/stone28615/ai-daily-review.git
 cd ai-daily-review
 pip install -r requirements.txt
 ```
